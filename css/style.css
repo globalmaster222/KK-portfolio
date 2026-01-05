@@ -429,6 +429,9 @@ body {
   gap: 25px;
   margin-bottom: 12px;
 }
+.footer__contact-link:hover {
+  opacity: 0.6;
+}
 .footer__contact-link img {
   max-width: 40px;
 }
